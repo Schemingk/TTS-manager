@@ -1,0 +1,30 @@
+# Build outputs & IDE caches
+bin/
+obj/
+publish/
+.vs/
+.vscode/
+*.user
+*.suo
+*.pdb
+*.dll
+*.deps.json
+*.runtimeconfig.json
+
+# Keep root prebuilt executable for end users, ignore other binaries
+*.exe
+!/TTS图包管家.exe
+
+# Runtime caches, logs, temp & local config
+*.log
+*.tmp
+*.part
+*.bak
+*.bak.json
+*.tts-tool-bak-*
+settings.json
+pack-index-*.json
+.env
+.env.*
+Thumbs.db
+Desktop.ini
